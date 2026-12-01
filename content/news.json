@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11",
+    "tag": "Huawei AppGallery",
+    "text_en": "On November 30, SITS Lab announced the launch of Owl, a free HarmonyOS app that uses radio-frequency sensing to help users check for hidden cameras. It is available on Huawei AppGallery.",
+    "text_zh": "11 月 30 日，实验室宣布「猫头鹰」App 正式上线华为应用市场，可免费下载。应用利用射频感知技术辅助排查隐藏摄像头。",
+    "source_url": "https://mp.weixin.qq.com/s/axG41UstyGW_x6wrnbKr6w"
+  },
+  {
     "date": "2025-11",
     "tag": "ACM MobiCom",
     "text_en": "A paper on LLM agents for traffic accident handling was selected for presentation at ACM MobiCom 2025.",
